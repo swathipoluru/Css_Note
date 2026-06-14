@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .child{
+            width:200px;
+            height: 200px;
+            
+            
+        }
+        #s1{
+            background-color: aqua;
+        }
+        #s2{
+            background-color: blue;
+        }
+        #s3{
+            background-color: brown;
+        }
+        #parent{
+            display: flex;
+             flex-direction: column;     /* flex directions = row,colomn,row reverse, colomn reverse*/
+            height:800px;
+            width:700px;
+            border: 2px solid yellowgreen;          /*flex wrap = if  our content is not sufficiant in one line then use flex wrap to move the next lint */ 
+            flex-wrap: wrap-reverse;
+            
+            
+    </style>
+</head>
+<body>
+    <div id="parent">
+    <div id="s1" class="child">swathi</div>   
+    <div id="s2" class="child">swathi 1</div> 
+    <div id="s3" class="child">swathi 2</div> 
+    <div id="s1" class="child">swathi3</div>   
+    <div id="s2" class="child">swathi 4</div> 
+    <div id="s3" class="child">swathi 5</div
+    </div>
+</body>
+</html>

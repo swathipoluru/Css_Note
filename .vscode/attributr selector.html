@@ -1,0 +1,109 @@
+<!--atrribute selector=use to style on element with specified attribute or attribute value
+1). [attribute="value"]=the value is match with exact valu of the value   
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>attribute=value</title>
+        <style>
+            p[title="para"]{
+                color: aqua;
+            }
+
+        </style>
+    </head>                                             
+    <body>
+        <p title="para">powerstar pavankalyan</p>
+        <p title="paragraph">powerstar pavankalyan</p>
+        <p title="para-graph">swathi</p>
+    </body>
+</html>
+2).[attribute|="value"]=our value is match with exact value    
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>attribute=value</title>
+        <style>
+            p[title|="para"]{
+                color: aqua;
+            }
+
+        </style>
+    </head>
+    <body>
+        <p title="para">powerstar pavankalyan</p>
+        <p title="paragraph">powerstar pavankalyan</p>
+        <p title="para-graph">swathi</p>
+    </body>
+</html>-->
+3).[attribute^="value"]=our value is bigining in the line    
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>attribute=value</title>
+        <style>
+            p[title^="para"]{
+                color: aqua;
+            }
+
+        </style>
+    </head>
+    <body>
+        <p title="para">powerstar pavankalyan</p>
+        <p title="para-graph">powerstar pavankalyan</p>
+        <p title="graph para">swathi</p>
+    </body>
+    </html>
+    <!--40.[attribute$="value"]=our value is match with end of the word   
+    <!DOCTYPE html>
+<html>
+    <head>
+        <title>attribute=value</title>
+        <style>
+            p[title$="para"]{
+                color: aqua;
+            }
+
+        </style>
+    </head>
+    <body>
+        <p title="para">powerstar pavankalyan</p>
+        <p title="para-graph">powerstar pavankalyan</p>
+        <p title="graph para">swathi</p>
+    </body>
+    </html>-->
+    5).[attribute*="value"]=our value is match with any word of the para    
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <title>attribute=value</title>
+            <style>
+                p[title*="para"]{
+                    color: aqua;
+                }
+    
+            </style>
+        </head>
+        <body>
+            <p title="para">powerstar pavankalyan</p>
+            <p title="parasgraph">powerstar pavankalyan</p>
+            <p title="graph para">swathi</p>
+        </body>
+        </html>
+        <!--6).[attribute~="value"]=value in appear in any one place   
+        <!DOCTYPE html>
+        <html>
+            <head>
+                <title>attribute=value</title>
+                <style>
+                    p[title~s="para"]{
+                        color: aqua;
+                    }
+        
+                </style>
+            </head>
+            <body>
+                <p title="para">powerstar pavankalyan</p>
+                <p title="paragraph">powerstar pavankalyan</p>
+                <p title="graph para">swathi</p>
+            </body>
+            </html> -->

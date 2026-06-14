@@ -1,0 +1,133 @@
+<!--2).combined selector
+     1).child selector=the style will apply for direct child of the tag
+        
+        <!DOCTYPE html>
+      <html>
+        <head>
+            <title>
+                child selectors
+            </title>
+            <style>
+                body>p{
+                    color: aqua;
+                    background-color: blue;
+                }
+
+                
+            </style>
+        </head>
+        <body>
+            <p>i have good knowledge in web development</p>
+            <p>i have completed 2 moths of internship on web development</p>
+            
+            <p>i have done project on the web development</p>
+            <p>
+            <h1>while comming to my strenths</h1>
+            </p>
+            <p>iam not depend on others to do my works</p>
+        </body>
+
+      </html> 
+      2).descending=the style will apply to the  entair page 
+    
+      
+        
+      <!DOCTYPE html>
+      <html>
+        <head>
+            <title>
+                descending selector
+            </title>
+            <style>
+                body div{
+                    color: aqua;
+                    background-color: blue;
+                }
+                
+                
+                
+            
+                
+            </style>
+        </head>
+        <body>
+            <div>
+            <p>i have good knowledge in web development</p>
+            <p>i have completed 2 moths of internship on web development</p>
+            <h1>
+            i have done project on the web development
+            </h1>
+            <h1>while comming to my strenths</h1>
+            <p>iam not depend on others to do my works</p>
+            <h3>i can easily remove unwanted peoples from my life</h3>
+            </div>
+        </body>
+
+      </html> 
+      3).assending sibling selector=apply the style to the next line of the content 
+
+      <!DOCTYPE html>
+      <html>
+        <head>
+            <title>
+                assending sibling  selector
+            </title>
+            <style>
+                del+p{
+                    color: aqua;
+                    background-color: blue;
+                }
+                
+            
+                
+            </style>
+        </head>
+        <body>
+            <div>
+            <p>i have good knowledge in web development</p>
+            <p>i have completed 2 moths of internship on web development</p>
+            <h1>
+            i have done project on the web development
+            </h1>
+            <h1>while comming to my strenths</h1>
+            <del> my name is swathi</del>
+            <p>iam not depend on others to do my works</p>
+            <h3>i can easily remove unwanted peoples from my life</h3>
+            </div>
+        </body>
+
+      </html> -->
+      4).general sibling selector = it is used where h1 tag is appear after p tag 
+       <!DOCTYPE html>
+      <html>
+        <head>
+            <title>
+                general sibling  selector
+            </title>
+            <style>
+                p~h1{
+                    color: aqua;
+                    background-color: blue;
+                }
+                
+            
+                
+            </style>
+        </head>
+        <body>
+            <div>
+            <p>i have good knowledge in web development</p>
+            <p>i have completed 2 moths of internship on web development</p>
+            <h1>
+            i have done project on the web development
+            </h1>
+            <h1>while comming to my strenths</h1>
+            <p>iam not depend on others to do my works</p>
+            <h1>i can easily remove unwanted peoples from my life</h3>
+            </div>
+            <body>
+                <html>
+    
+      
+        
+         

@@ -1,0 +1,267 @@
+<!--pseudocalss elements=used to style an element based on its states
+:hover=which is used for any html tag 
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>pseudo class elements</title>
+        <style>
+            p:hover {
+            
+            background:aqua;
+            color:red
+                
+            }
+        </style>
+
+    </head>
+    <body>
+        <p>nothing is impossible when you say im possible</p>
+    </body>
+</html>  
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>pseudo class elements</title>
+        <style>
+            p:target {
+                color:red
+                
+            }
+        </style>
+
+    </head>
+    <body>
+        <a href="http://www.amazon.com">amazon</a> 
+        <a href="#last">last</a>
+
+        <p id="first"> first para Konidala Pawan Kalyan[5] (born Konidala Kalyan Kumar;[8] 2 September 1971)[2] is an Indian politician, 
+        actor and philanthropist serving as the 10th Deputy Chief Minister of Andhra Pradesh since June 2024. 
+        He is also the Minister of Panchayat Raj, Rural Development and Rural Water Supply; Environment, Forests,
+         Science and Technology in the Government of Andhra Pradesh and an MLA representing the Pitapuram constituency.
+        [3] He is the founder and president of the Janasena Party.
+</p>
+<p>Konidala Pawan Kalyan[5] (born Konidala Kalyan Kumar;[8] 2 September 1971)[2] is an Indian politician, 
+    actor and philanthropist serving as the 10th Deputy Chief Minister of Andhra Pradesh since June 2024. 
+    He is also the Minister of Panchayat Raj, Rural Development and Rural Water Supply; Environment, Forests,
+     Science and Technology in the Government of Andhra Pradesh and an MLA representing the Pitapuram constituency.
+    [3] He is the founder and president of the Janasena Party.
+</p>
+
+
+<p id="last"> last paraKonidala Pawan Kalyan[5] (born Konidala Kalyan Kumar;[8] 2 September 1971)[2] is an Indian politician, 
+    actor and philanthropist serving as the 10th Deputy Chief Minister of Andhra Pradesh since June 2024. 
+    He is also the Minister of Panchayat Raj, Rural Development and Rural Water Supply; Environment, Forests,
+     Science and Technology in the Government of Andhra Pradesh and an MLA representing the Pitapuram constituency.
+    [3] He is the founder and president of the Janasena Party.
+</p>
+<a href="#first">first</a>
+
+
+    </body>
+
+
+</html>
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>focus</title>
+        <style>
+            input:focus {
+                color:aqua;
+                background:brown;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text">
+    email:<input type="text">
+    </body>
+</html>
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>required</title>
+        <style>
+            input:required {
+                color:aqua;
+                background:brown;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text">
+    email:<input type="text" required>
+    </body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>optional</title>
+        <style>
+            input:optional {
+                color:aqua;
+                background:brown;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text">
+    email:<input type="text" required>
+    </body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>read only</title>
+        <style>
+            input:read-only {
+                color:red;
+                background:blue;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text" readonly>
+    place:<input type="text" readonly>
+    </body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>read only</title>
+        <style>
+            input:read-write {
+                color:red;
+                background:blue;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text" readonly>
+    place:<input type="text">
+    </body>
+</html>  
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>read only</title>
+        <style>
+            input:valid {
+                color:red;
+                background:blue;
+            }
+            input:invalid {
+                color:blue;
+                background-color: aquamarine;
+
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text" minlength="5">
+    place:<input type="text">
+    </body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>disabled</title>
+        <style>
+            input:disabled {
+                color:red;
+                background:blue;
+            }
+        </style>
+    </head>
+    <body>
+    <input type="text">
+    <input type="submit">
+    </body>
+</html>  
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>default</title>
+        <style>
+            input:default+label {
+                color:red;
+                background:green;
+            }
+        </style>
+    </head>
+    <body>
+    <input type="checkbox"><lable>telugu</lable>
+    <input type="checkbox"><label>english</label>
+    <input type="checkbox" checked><label>hindi</label>
+    </body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>checked</title>
+        <style>
+            input:checked + label {
+                color:red;
+                background:green;
+            }
+        </style>
+    </head>
+    <body>
+    <input type="checkbox"><label>telugu</label>
+    <input type="checkbox"><label>english</label>
+    <input type="checkbox"><label>hindi</label>
+</body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>in-range</title>
+        <style>
+            input:in-range {
+                color:red;
+                background:blue;
+            }
+            input:out-of-range {
+                color:green;
+                background:yellow;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="number" min="45" max="100">
+    
+    </body>
+</html> 
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>enabled</title>
+        <style>
+            input:enabled {
+                color:red;
+                background:blue;
+            }
+        </style>
+    </head>
+    <body>
+    name:<input type="text">
+    place:<input type="text" disabled>
+    </body>
+</html> -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>read only</title>
+        <style>
+            textarea:empty {
+                color:red;
+                background:blue;
+            }
+        </style>
+    </head>
+    <body>
+<textarea></textarea>
+    </body>
+</html>  

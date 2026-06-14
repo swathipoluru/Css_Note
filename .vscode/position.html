@@ -1,0 +1,132 @@
+<!--position=place the elements in web pge based on its position from the starting menu bar
+1).static= there is no change in its position
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>position tag in css</title>
+    </head>
+    <body>
+        <div>power star 1</div>
+        <div>power star 2</div>
+        <div>power star 3</div>
+    </body>
+</html>
+2).absolute = space is apply based on its parent position . if it is dose not have any parent then it will start from actual document body
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>position tag in css</title>
+        <style>
+        .swathi{
+           
+            position:absolute;
+            top:50px;
+            left:50px;
+            bottom:50px;
+            right:50px;
+            width:50px;
+            height: 50px;
+        }
+        </style>
+    </head>
+    <body>
+        <div>power star 1</div>
+        <div class="swathi">power star 2</div>
+        <div >power star 3</div>
+    </body>
+    </html>  
+    3).relative=the content is changed from its actual position 
+    <!DOCTYPE html>
+<html>
+    <head>
+        <title>position tag in css</title>
+        <style>
+        .swathi{
+           
+            position:relative;
+            top:50px;
+            left:50px;
+            bottom:50px;
+            right:50px;
+            
+        }
+        </style>
+    </head>
+    <body>
+        <div>power star 1</div>
+        <div class="swathi">power star 2</div>
+        <div >power star 3</div>
+    </body>
+    </html>
+    4).fixed=   -->
+    <!DOCTYPE html>
+<html>
+    <head>
+        <title>position tag in css</title>
+        <style>
+        .sd1{
+            position:fixed;
+             background-color: aqua;
+             height: 100px;
+             width:400px;
+             top: 50px;
+        }
+            .sd2{
+                
+                top:150px;
+                background-color: brown;
+                height:400px;
+            }
+            .sd3{
+                background-color: black;
+                height:500px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="sd1">power star 1</div>
+        <div class="sd2">power star 2</div>
+        <div class="sd3">power star 3</div>
+    </body>
+    </html>
+    <!--5).sticky=  dose not move the web page when we have to reach at particular position   
+    <!DOCTYPE html>
+<html>
+    <head>
+        <title>position tag in css</title>
+        <style>
+        .sd1{
+            
+             background-color: aqua;
+             height: 300px;
+             
+            
+        }
+            .sd2{
+                
+                position:sticky;
+                background-color: brown;
+                height:100px;
+                top:50px;
+            }
+            .sd3{
+                
+                background-color:pink;
+                height:400px;
+            }
+            .sd4{
+                background-color:yellowgreen;
+                height:400px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="sd1">power star 1</div>
+        <div class="sd2">power star 2</div>
+        <div class="sd3">power star 3</div>
+        <div class="sd4">power star 4</div>
+    </body>
+    </html>  -->
+    
